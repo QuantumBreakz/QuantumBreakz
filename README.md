@@ -19,7 +19,7 @@
 
 <div align="center">
   
-🧠 Working on **Data Mining, Data Engineering, Data Analysis, ML & DL Algorithms**  
+🧠 Working on **Data Science, Data Engineering, Data Analysis, ML & DL Algorithms**  
 🌱 Exploring **Real-time AI Systems, NLP & Generative AI**  
 🤝 Open to collaborate on **AI-driven research & production**  
 💬 Ask me about **Data Science, ML Models & Neural Networks**
