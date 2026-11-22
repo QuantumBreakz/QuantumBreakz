@@ -1,38 +1,48 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ali%20Ahmed&fontSize=80&fontAlignY=35&desc=Data%20Scientist%20%7C%20AI%20Engineer%20%7C%20ML%20Researcher&descAlignY=55&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ali%20Ahmed&fontSize=80&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20KYC%20Computer%20Vision%20%C2%B7%20Lahore&descAlignY=55&descAlign=50" width="100%"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=Data+Scientist;AI+Engineer;Machine+Learning+Researcher;Python+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&random=false&width=500&lines=AI+Engineer;LLM+Systems+%26+Agents;KYC+Computer+Vision+%26+OCR;Open-Source+Contributor" alt="AI engineer, LLM systems and agents, KYC computer vision and OCR, open-source contributor" />
 </div>
 
 <br>
 
 ## 🎯 About Me
+
+**Ali Ahmed** (QuantumBreakz) is an AI engineer in Lahore, Pakistan. I build production AI end to end: computer vision and multilingual OCR for identity verification (KYC) at [ShuftiPro](https://shuftipro.com/), multi-agent LLM systems at [Kryptomind](https://kryptomind.com/), and open-source fixes in LiteLLM, Node.js and Symfony.
+
+🌐 **Website and writing:** [aliahmed.si](https://aliahmed.si/) · 90+ articles with tested code on LLMs, RAG, AI agents, KYC and backend reliability, in [topic guides](https://aliahmed.si/topics/)
+
 <div align="center">
   <img src="./Christian-Dior.gif" width="500" alt="AI Animation"/>
 </div>
 
-<p align="center">
-  <em>"Crafting intelligent systems with data, logic, and precision — turning raw data into meaningful insights and real-world impact."</em>
-</p>
+### 🔧 Open-source contributions
 
-<div align="center">
-  
-🧠 Working on **Data Science, Data Engineering, Data Analysis, ML & DL Algorithms**  
-🌱 Exploring **Real-time AI Systems, NLP & Generative AI**  
-🤝 Open to collaborate on **AI-driven research & production**  
-💬 Ask me about **Data Science, ML Models & Neural Networks**
+- **LiteLLM**: [stop re-compressing retrieved content in client tool loops](https://github.com/BerriAI/litellm/pull/38591) (merged) · [identify auto-router savings by deployment](https://github.com/BerriAI/litellm/pull/38834) (fixed upstream)
+- **Node.js**: [http: count buffered outgoing data in bytes](https://github.com/nodejs/node/pull/66039) (in review)
+- **Symfony**: [Validator: fix missing Tagalog translations](https://github.com/symfony/symfony/pull/64940) (merged)
+- **NanoClaw**: [authenticate loopback webhook to prevent action forgery](https://github.com/nanocoai/nanoclaw/pull/3065) (fixed upstream)
 
-</div>
+### 📦 Packages
+
+- [`mrz-checkdigit`](https://pypi.org/project/mrz-checkdigit/) (PyPI): validate passport MRZ check digits, repair OCR misreads, parse MRZ dates
+- [`pk-cnic`](https://pypi.org/project/pk-cnic/) (PyPI): validate and read Pakistani CNIC numbers
+
+### ✍️ Guides
+
+[KYC and identity verification](https://aliahmed.si/topics/kyc-identity-verification/) · [Production LLM engineering](https://aliahmed.si/topics/production-llm-engineering/) · [AI agents and MCP](https://aliahmed.si/topics/ai-agents/) · [RAG and search](https://aliahmed.si/topics/rag-and-search/) · [Reliable backends](https://aliahmed.si/topics/reliable-backends/)
 
 ---
 
 ## 🌐 Socials
 <p align="center">
+  <a href="https://aliahmed.si/"><img src="https://img.shields.io/badge/Website-aliahmed.si-111213?style=for-the-badge" alt="Website: aliahmed.si"/></a>
+  <a href="https://dev.to/quantumbreakz"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV"/></a>
   <a href="https://discord.com/users/1043065868923457556"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://www.instagram.com/_aliahmed_._?igsh=OWxibWNiOHloZHNz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://www.linkedin.com/in/ali-ahmed-hustletothemax92/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ali-ahmed-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 ---
