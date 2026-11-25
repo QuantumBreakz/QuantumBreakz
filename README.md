@@ -12,7 +12,7 @@
 
 **Ali Ahmed** (QuantumBreakz) is an AI engineer in Lahore, Pakistan. I build production AI end to end: computer vision and multilingual OCR for identity verification (KYC) at [ShuftiPro](https://shuftipro.com/), multi-agent LLM systems at [Kryptomind](https://kryptomind.com/), and open-source fixes in LiteLLM, Node.js and Symfony.
 
-🌐 **Website and writing:** [aliahmed.si](https://aliahmed.si/) · 90+ articles with tested code on LLMs, RAG, AI agents, KYC and backend reliability, in [topic guides](https://aliahmed.si/topics/)
+🌐 **Website and writing:** [aliahmed.si](https://aliahmed.si/) · 100+ articles with tested code on LLMs, RAG, AI agents, KYC and backend reliability, in [topic guides](https://aliahmed.si/topics/)
 
 <div align="center">
   <img src="./Christian-Dior.gif" width="500" alt="AI Animation"/>
@@ -29,6 +29,7 @@
 
 - [`mrz-checkdigit`](https://pypi.org/project/mrz-checkdigit/) (PyPI): validate passport MRZ check digits, repair OCR misreads, parse MRZ dates
 - [`pk-cnic`](https://pypi.org/project/pk-cnic/) (PyPI): validate and read Pakistani CNIC numbers
+- [`llm-sse-parse`](https://www.npmjs.com/package/llm-sse-parse) (npm): parse streamed LLM responses (Server-Sent Events) correctly, with zero dependencies
 
 ### ✍️ Guides
 
@@ -92,6 +93,7 @@
 
 | Project | Description | Repository |
 |---------|-------------|------------|
+| **PlantDocket** | Document control for factory drawings and policies: revisions, ordered departmental approvals, email-verified guest downloads and audit trails. Write-ups: [approvals](https://aliahmed.si/blog/document-approval-workflow-go/), [guest codes](https://aliahmed.si/blog/email-otp-guest-file-sharing-go/), [resumable downloads](https://aliahmed.si/blog/http-range-requests-go/). | [View Repo](https://github.com/QuantumBreakz/plantdocket-backend) |
 | **RAG Chatbot** | Retrieval-Augmented Generation Chatbot: Built a full-stack chatbot powered by RAG techniques, integrating LLMs with custom knowledge bases. | [View Repo](https://github.com/QuantumBreakz/RAG-CHATBOT) |
 | **Virtual Doctor** | A personalized virtual doctor system leveraging sentiment & emotion spectrum analysis, delivering tailored diagnostics and insights. | [View Repo](https://github.com/QuantumBreakz/Virtual-Doctor) |
 | **MQTT IoT System** | IoT/Smart-Environments project using the MQTT protocol to monitor & control distributed sensors in real-time. | [View Repo](https://github.com/QuantumBreakz/MQTT-K-Project) |
