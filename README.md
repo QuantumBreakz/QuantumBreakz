@@ -31,6 +31,22 @@
 - [`pk-cnic`](https://pypi.org/project/pk-cnic/) (PyPI): validate and read Pakistani CNIC numbers
 - [`llm-sse-parse`](https://www.npmjs.com/package/llm-sse-parse) (npm): parse streamed LLM responses (Server-Sent Events) correctly, with zero dependencies
 
+### 🧰 Free tools (run in your browser)
+
+[MRZ checker](https://aliahmed.si/tools/mrz-checker/) for passports and ID cards · [CNIC number checker](https://aliahmed.si/tools/cnic-validator/) · [IBAN, routing number and card checker](https://aliahmed.si/tools/iban-checker/)
+
+### 📰 Latest articles
+
+<!-- LATEST-ARTICLES:START -->
+- [asyncio.gather with a timeout: a deadline for the whole batch without losing the results that finished](https://aliahmed.si/blog/asyncio-gather-timeout-partial-results/)
+- [Routing number and account number checksums: which bank numbers have a check digit, and how to validate them](https://aliahmed.si/blog/bank-routing-number-checksum/)
+- [Removing an allowed value from a Postgres column: CHECK constraints, defaults, and why enums can't drop a value](https://aliahmed.si/blog/postgres-remove-allowed-value-check-enum/)
+- [Letting users delete only their own rows with Postgres row-level security, and why a blocked delete returns 0 rows](https://aliahmed.si/blog/postgres-rls-delete-own-rows/)
+- [Two test assumptions that broke on a real database: a fake clock and an empty table](https://aliahmed.si/blog/fake-clock-shared-database-tests/)
+- [Why new records vanished from our Kanban board: a status with no column](https://aliahmed.si/blog/kanban-board-missing-status-column/)
+- More: [all articles](https://aliahmed.si/blog/)
+<!-- LATEST-ARTICLES:END -->
+
 ### ✍️ Guides
 
 [KYC and identity verification](https://aliahmed.si/topics/kyc-identity-verification/) · [Production LLM engineering](https://aliahmed.si/topics/production-llm-engineering/) · [AI agents and MCP](https://aliahmed.si/topics/ai-agents/) · [RAG and search](https://aliahmed.si/topics/rag-and-search/) · [Reliable backends](https://aliahmed.si/topics/reliable-backends/)
@@ -41,6 +57,7 @@
 <p align="center">
   <a href="https://aliahmed.si/"><img src="https://img.shields.io/badge/Website-aliahmed.si-111213?style=for-the-badge" alt="Website: aliahmed.si"/></a>
   <a href="https://dev.to/quantumbreakz"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV"/></a>
+  <a href="https://medium.com/@ali.ahmed.work.dev"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://discord.com/users/1043065868923457556"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://www.instagram.com/_aliahmed_._?igsh=OWxibWNiOHloZHNz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://www.linkedin.com/in/ali-ahmed-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
