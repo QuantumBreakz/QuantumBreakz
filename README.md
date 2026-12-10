@@ -38,12 +38,12 @@
 ### 📰 Latest articles
 
 <!-- LATEST-ARTICLES:START -->
+- [Readers found 4 bugs in my tested code in one week: what my tests missed](https://aliahmed.si/blog/readers-found-bugs-in-tested-code/)
 - [Calculating age from a date of birth in Python: the shortcuts that fail on birthdays, 29 February, and whose 'today' it is](https://aliahmed.si/blog/calculate-age-from-date-of-birth-python/)
 - [asyncio.gather with a timeout: a deadline for the whole batch without losing the results that finished](https://aliahmed.si/blog/asyncio-gather-timeout-partial-results/)
 - [Routing number and account number checksums: which bank numbers have a check digit, and how to validate them](https://aliahmed.si/blog/bank-routing-number-checksum/)
 - [Removing an allowed value from a Postgres column: CHECK constraints, defaults, and why enums can't drop a value](https://aliahmed.si/blog/postgres-remove-allowed-value-check-enum/)
 - [Letting users delete only their own rows with Postgres row-level security, and why a blocked delete returns 0 rows](https://aliahmed.si/blog/postgres-rls-delete-own-rows/)
-- [Two test assumptions that broke on a real database: a fake clock and an empty table](https://aliahmed.si/blog/fake-clock-shared-database-tests/)
 - More: [all articles](https://aliahmed.si/blog/)
 <!-- LATEST-ARTICLES:END -->
 
