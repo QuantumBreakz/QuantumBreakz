@@ -38,12 +38,12 @@
 ### 📰 Latest articles
 
 <!-- LATEST-ARTICLES:START -->
+- [Validating an Emirates ID number: the 784 format, the Luhn check digit, and reading it from the card's MRZ](https://aliahmed.si/blog/emirates-id-number-validation/)
 - [Reading a passport MRZ when OCR drops the < characters: rebuilding the line with check digits](https://aliahmed.si/blog/mrz-ocr-missing-filler-characters/)
 - [The Verhoeff check digit, explained with Python: how Aadhaar numbers catch typos Luhn misses](https://aliahmed.si/blog/verhoeff-check-digit-aadhaar/)
 - [UK sort code and account number validation: how modulus checking works, tested on all 34 Vocalink cases](https://aliahmed.si/blog/uk-sort-code-account-number-modulus-check/)
 - [Readers found 4 bugs in my tested code in one week: what my tests missed](https://aliahmed.si/blog/readers-found-bugs-in-tested-code/)
 - [Calculating age from a date of birth in Python: the shortcuts that fail on birthdays, 29 February, and whose 'today' it is](https://aliahmed.si/blog/calculate-age-from-date-of-birth-python/)
-- [asyncio.gather with a timeout: a deadline for the whole batch without losing the results that finished](https://aliahmed.si/blog/asyncio-gather-timeout-partial-results/)
 - More: [all articles](https://aliahmed.si/blog/)
 <!-- LATEST-ARTICLES:END -->
 
